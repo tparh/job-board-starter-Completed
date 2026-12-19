@@ -1,0 +1,6 @@
+{
+  "name": "Roleboard",
+  "description": "A minimal job board with persistent server-side saved jobs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
